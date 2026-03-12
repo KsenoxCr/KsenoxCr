@@ -37,5 +37,4 @@ Started with C# and Unity, moved into full-stack web development. Interested in 
 
 ## Contact
 
-📍 Finland, Espoo
-📬 message@thesensed.com
+message@thesensed.com
