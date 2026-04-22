@@ -1,6 +1,6 @@
 # Akseli
 
-Software developer and ICT student based in Finland. Building toward independent software development and startup work.
+Software developer and ICT student based in Finland.
 
 ---
 
