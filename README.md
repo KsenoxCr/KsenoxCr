@@ -13,14 +13,6 @@ Software developer and ICT student based in Finland. Building toward independent
 
 ---
 
-## Current focus
-
-- Finishing a full-stack AI news aggregator built on the T3 stack (Next.js, tRPC, Prisma, PostgreSQL) — school capstone project
-- Evaluating local LLM inference setups: cloud GPU VPS and a planned dual RTX 3090 build
-- Deepening Linux internals knowledge: package signing chains, filesystem, shell internals
-
----
-
 ## Projects
 
 See pinned repositories.
